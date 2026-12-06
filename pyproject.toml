@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "decoder-backlog"
+version = "0.1.0"
+description = "Will your QEC decoder keep up? Simulates syndrome backlog, T-gate reaction stalls and runtime blow-up, and sizes the decoder you need."
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.9"
+dependencies = []
+
+[project.scripts]
+decoder-backlog = "decoder_backlog.cli:main"
+
+[tool.setuptools]
+packages = ["decoder_backlog"]
