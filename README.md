@@ -13,6 +13,12 @@ decoder-backlog size --max-slowdown 1.5 --decoders 4      # required decode time
 decoder-backlog run --decode 0.9 --sigma 1.0              # tail latency hurts even below the cliff
 ```
 
+## Install
+
+```bash
+pip install "git+https://github.com/devsoniclk/decoder-backlog.git"
+```
+
 ## Limits
 
 The program model is a chain of sequential T layers separated by a fixed number of rounds; real compilers overlap work. Parallel efficiency is one number. Treat outputs as engineering bounds and calibrate with your decoder's measured per-round time distribution.
