@@ -28,3 +28,9 @@ The program model is a chain of sequential T layers separated by a fixed number 
 NVIDIA's CUDA-Q QEC playback emulator studies decoder backlog on real hardware and transports, and SWIPER-SIM (arXiv 2412.05115) simulates program-level reaction time. decoder-backlog is a small, hardware-free planning tool for sizing decoders before you build them.
 
 MIT licensed. No dependencies.
+
+## Tests
+
+```bash
+python3 -m unittest discover -s tests
+```
